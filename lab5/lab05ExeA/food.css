@@ -1,0 +1,98 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Open Sans', Arial, sans-serif;
+  background-color: #fff2de;
+  color: #2b2b2b;
+}
+
+h1, h2 {
+  font-family: 'Poppins', sans-serif;
+}
+
+header {
+  background-image: url('header-bg.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: #fff;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+nav ul {
+  list-style-type: none;
+  overflow: hidden;
+  background-color: #2b2b2b;
+}
+
+nav li {
+  float: left;
+}
+
+nav li a {
+  display: block;
+  padding: 14px 20px;
+  color: #fff;
+  text-decoration: none;
+}
+
+nav li a:hover {
+  background-color: #E67E22;
+}
+
+nav li a.active {
+  background-color: #E67E22;
+}
+
+.about p {
+  text-align: justify;
+  line-height: 1.6;
+  margin-bottom: 14px;
+}
+
+.menu {
+  margin-top: 30px;
+}
+
+#stall-table {
+  border-collapse: collapse;
+  width: 100%;
+  margin-top: 15px;
+}
+
+#stall-table th, #stall-table td {
+  border: 1px solid #ccc;
+  padding: 10px 14px;
+}
+
+#stall-table th {
+  background-color: #e07a3e;
+  color: #fff;
+  text-transform: uppercase;
+}
+
+#stall-table tr:nth-child(even) {
+  background-color: #f3e4c8;
+}
+
+#stall-table tr:hover {
+  background-color: #e6c98a;
+}
+
+#stall-table td:last-child, #stall-table th:last-child {
+  text-align: right;
+}
+
+footer {
+  background-color: #f3e4c8;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+  font-size: 0.9rem;
+}
