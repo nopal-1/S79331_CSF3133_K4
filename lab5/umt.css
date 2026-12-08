@@ -1,0 +1,104 @@
+body {
+  background-image: url("terengganu.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  font-family: 'Poppins', sans-serif;
+  background-color: #0a466b;
+  margin: 0;
+  padding: 0;
+  color: #000000;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+header {
+  background-image: url("terengganu.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center 70%;
+  background-color: #0b3d5c;
+  color: rgb(255, 255, 255);
+  text-align: center;
+  padding: 20px;
+}
+
+nav ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #484848;
+}
+
+nav li {
+  float: left;
+}
+
+nav li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+nav li a:hover {
+  background-color: #454545;
+}
+
+p {
+    color: #ffffff;
+}
+
+section {
+  flex: 1;
+  padding: 20px 40px;
+  line-height: 1.6;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin-top: 20px;
+}
+
+table td, table th {
+  border: 1px solid #000000;
+  padding: 8px;
+}
+
+table tr {
+  background-color: #ffffff;
+}
+
+table tr:hover {
+  background-color: #0000002d;
+  color:#ffffff
+}
+
+table th {
+  padding-top: 12px;
+  padding-bottom: 12px;
+  text-align: center;
+  text-transform: uppercase;
+  background-color: #031925;
+  color: white;
+}
+
+footer {
+  background-image: url("terengganu.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center 95%;
+  background-color: #09334c;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
