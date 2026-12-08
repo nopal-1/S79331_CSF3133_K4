@@ -1,0 +1,96 @@
+/* ===== Base typography ===== */
+body {
+  font-family: 'Roboto', sans-serif;       /* Error 7 fixed: 'Robotto' -> 'Roboto' */
+  margin: 0;
+}
+
+h1, h2, h3 {
+  font-family: 'Merriweather', serif;      /* second Google Font added for headings */
+}
+
+p {
+  line-height: 1.6;                        /* requirement 8: readable paragraph spacing */
+}
+
+/* ===== 5. Header with background image ===== */
+header {
+  background-image: url("books.jpg");      /* paper.gif from Lab 5.7 */
+  background-size: cover;
+  background-position: right top;
+  background-repeat: no-repeat;             /* Error 8 fixed: "no repeat" -> "no-repeat" */
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+header h1 {
+  margin: 0 0 10px;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.7); /* keeps white text readable on the image */
+}
+
+/* ===== 2. Horizontal navigation bar ===== */
+nav ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #333;
+}
+
+nav li {
+  float: left;
+}
+
+nav li a {
+  display: block;                           /* Error 10 fixed: "inline" -> "block" */
+  color: white;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+nav li a:hover {                            /* Error 11 fixed: "li:a:hover" -> "li a:hover" */
+  background-color: #111;
+}
+
+nav li a.active {                           /* requirement 6: active Home link, different colour */
+  background-color: #27AE60;
+}
+
+/* ===== 7. Table styling ===== */
+#products {                                 /* Error 12 fixed: matches id="products" in HTML */
+  border-collapse: collapse;                /* Error 13 fixed: "collapsed" -> "collapse" */
+  width: 100%;
+}
+
+#products td, #products th {
+  border: 1px solid #ddd;
+  padding: 8px;
+}
+
+#products th {
+  background-color: #04AA6D;
+  color: white;
+  text-transform: uppercase;                /* requirement 7: uppercase header */
+  text-align: center;                       /* requirement 7: centred header */
+  padding-top: 12px;
+  padding-bottom: 12px;
+}
+
+#products tr:nth-child(even) {              /* Error 14 fixed: nth-child(2) -> nth-child(even) */
+  background-color: #f2f2f2;
+}
+
+#products tr:hover {                        /* Error 15 fixed: "tr:hovered" -> "tr:hover" */
+  background-color: #ddd;
+}
+
+#products td:last-child {
+  text-align: right;                        /* requirement 7: Price column right-aligned */
+}
+
+/* ===== 6. Footer ===== */
+footer {
+  background-color: #f1f1f1;                /* Error 16 fixed: missing semicolon added */
+  text-align: center;
+  padding: 10px;
+}
