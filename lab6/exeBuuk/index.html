@@ -1,1 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Math Quiz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
+  <!-- Header that introduces the quiz -->
+  <header>
+    <h1>Math Quiz</h1>
+    <p>Test your math</p>
+  </header>
+
+  <main>
+    <!-- Section for questions, options and timer -->
+    <section id="quiz-section">
+      <div id="start-screen">
+        <button id="start-btn">Start Quiz</button>
+      </div>
+
+      <div id="quiz-box" class="hidden">
+        <div class="quiz-info">
+          <span id="question-number"></span>
+          <span id="timer"></span>
+        </div>
+        <h2 id="question-text"></h2>
+        <div id="options"></div>
+      </div>
+    </section>
+
+    <!-- Section for feedback -->
+    <section id="feedback-section">
+      <p id="feedback"></p>
+    </section>
+
+    <!-- Button to submit answers and navigate -->
+    <button id="action-btn" class="hidden">Submit</button>
+  </main>
+
+  <!-- Footer to display the score -->
+  <footer>
+    <p id="score">Score: 0</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
