@@ -1,0 +1,56 @@
+/*  Page  */
+body {
+  font-family: Arial, sans-serif;
+  background: #eef2f6;
+  margin: 0;
+  padding: 16px;
+  color: #222;
+}
+
+/*  Header  */
+header {
+  background: #1f5075;
+  color: #fff;
+  padding: 14px 18px;
+  border-radius: 6px;
+}
+header h1 { margin: 0 0 4px; font-size: 24px; }
+header p  { margin: 0; font-size: 14px; }
+
+/*  Sections  */
+section {
+  background: #fff;
+  margin-top: 12px;
+  padding: 14px 18px;
+  border-radius: 6px;
+}
+
+/*  Buttons with hover effect  */
+button {
+  padding: 8px 16px;
+  background: #2b7bb9;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+button:hover { background: #1f5075; }
+
+/*  Images: fixed size  */
+.arena { display: flex; justify-content: center; align-items: center; gap: 24px; margin-top: 12px; text-align: center; }
+.arena p { margin: 0 0 6px; font-weight: bold; }
+img { width: 120px; height: 120px; }
+.vs { font-size: 20px; font-weight: bold; color: #777; }
+
+/*  Result and score  */
+#result { font-size: 20px; font-weight: bold; min-height: 24px; text-align: center; }
+.score { text-align: center; }
+
+/*  History table  */
+table { width: 100%; border-collapse: collapse; margin-bottom: 12px; }
+th, td { border: 1px solid #ccc; padding: 8px; text-align: center; }
+th { background: #1f5075; color: #fff; }
+
+/*  Footer  */
+footer { text-align: center; font-size: 13px; color: #666; margin-top: 12px; }
