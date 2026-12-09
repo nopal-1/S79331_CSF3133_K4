@@ -1,1 +1,27 @@
-
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Grade Calculator</title>
+<!-- Extension: link the stylesheet -->
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h2>Student Grade Calculator</h2>
+<form name="gradeForm" onsubmit="return checkMark()">
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="name"><br>
+    <label for="mark">Mark (0-100):</label>
+    <input type="text" id="mark" name="mark"><br>
+    <button type="submit">Check Grade</button>
+    <!-- Part 2: Random Mark button -->
+    <button type="button" onclick="randomMark()">Random Mark</button>
+</form>
+<p id="result"></p>
+<!-- Extension: date and time of checking -->
+<p id="checkedOn"></p>
+<button onclick="showTable()">Show Grade Table</button>
+<div id="tableContainer"></div>
+<script src="grade.js"></script>
+</body>
+</html>
